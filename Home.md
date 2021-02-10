@@ -1,0 +1,13 @@
+# Home Assistant Teams Wiki - How to Set this up!
+
+This Wiki will give a detailed flow of the general setup of this Automation. It's fairly simple to setup and should take no more than half hour for the basic setup as is. 
+
+As mentioned on the README the basic flow is:
+
+- Add PowerShell Scripts as required to Task Scheduler
+- Create Template Sensor in Home Assistant to take in Raw sensor details
+- Add Blinkt! code to Raspberry Pi with Blinkt!
+- Create Systemd services to run script each time
+- Add Home-Assistant Automations including:
+  - Actions to take on different statuses
+  - MQTT actions for Blinkt!
