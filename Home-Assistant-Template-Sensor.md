@@ -4,7 +4,7 @@ You should now have a teams_raw sensor populating itself within Home Assistant. 
 
 Therefore, add to your configuration.yaml in Home Assistant the following details:
 
-'''
+```
 - sensor
   - platform: template
     sensors:
@@ -23,4 +23,4 @@ Therefore, add to your configuration.yaml in Home Assistant the following detail
             {% else %}
               {{ states("sensor.teams_raw") }}
             {% endif %}
-'''
+```
