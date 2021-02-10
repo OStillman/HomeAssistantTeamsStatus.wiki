@@ -5,7 +5,7 @@ This Wiki will give a detailed flow of the general setup of this Automation. It'
 As mentioned on the README the basic flow is:
 
 - [Add PowerShell Scripts as required to Task Scheduler](https://github.com/OStillman/HomeAssistantTeamsStatus/wiki/PowerShell-Scripts)
-- Create Template Sensor in Home Assistant to take in Raw sensor details
+- [Create Template Sensor in Home Assistant to take in Raw sensor details](https://github.com/OStillman/HomeAssistantTeamsStatus/wiki/Home-Assistant-Template-Sensor)
 - Add Blinkt! code to Raspberry Pi with Blinkt!
 - Create Systemd services to run script each time
 - Add Home-Assistant Automations including:
